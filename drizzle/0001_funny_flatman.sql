@@ -1,0 +1,1 @@
+CREATE INDEX `idx_uploads_application_email` ON `uploads` (`application_email`);
